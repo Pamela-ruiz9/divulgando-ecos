@@ -15,7 +15,7 @@
 
 | Día | Formato | Rol |
 |---|---|---|
-| Lunes | Carrusel (5–8 slides) | Profundidad: se guarda y se comparte |
+| Lunes | Carrusel (6–8 slides) | Profundidad: se guarda y se comparte |
 | Miércoles | Imagen con un dato | Rápido; ideal para actualidad |
 | Viernes | Reel (15–30 s) | Alcance: gente nueva |
 

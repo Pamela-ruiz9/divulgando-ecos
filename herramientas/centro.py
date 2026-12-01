@@ -215,7 +215,9 @@ def revisar_post(p: Post, hoy: dt.date) -> None:
     if pendientes and p.estado in ("listo", "publicado"):
         for item in pendientes:
             add(("bloqueo", f"Checklist sin marcar: {item.strip()}"))
-    if hay_cifras and avanzado and not notas:
+    # Las casillas solas no cuentan como notas: hay que explicar el cálculo.
+    sin_casillas = re.sub(r"(?m)^\s*- \[[ xX]\].*$", "", notas).strip()
+    if hay_cifras and avanzado and not sin_casillas:
         add(("aviso", "Sin `## Notas de verificación`"))
 
     # Archivos y marca.

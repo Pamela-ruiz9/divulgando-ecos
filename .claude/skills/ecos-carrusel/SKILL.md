@@ -18,7 +18,7 @@ por partes, antes/después, una lista que vale la pena guardar. Reel cuando tien
 movimiento o un desenlace que hay que ver. Una sola afirmación no es ninguno de
 los dos: pásala a `/ecos-reel`.
 
-## Estructura (6–10 slides)
+## Estructura (6–8 slides)
 
 ```
 1        PORTADA   el gancho, ≤ 6 palabras, legible en miniatura. Una línea de promesa debajo.
