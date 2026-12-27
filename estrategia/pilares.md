@@ -15,7 +15,7 @@
 
 | Día | Formato | Rol |
 |---|---|---|
-| Lunes | Carrusel (5–8 slides) | Profundidad: se guarda y se comparte |
+| Lunes | Carrusel (6–8 slides) | Profundidad: se guarda y se comparte |
 | Miércoles | Imagen con un dato | Rápido; ideal para actualidad |
 | Viernes | Reel (15–30 s) | Alcance: gente nueva |
 
@@ -39,6 +39,8 @@ No difundimos fake news. Ningún post sale con una cifra que no podamos sustenta
 6. **Si no se puede verificar, no se publica** (o se reformula sin la cifra).
 
 ## Propuesta semanal de temas (para la rutina automática)
+
+Punto de partida: `python3 herramientas/centro.py --brief` (huecos del calendario, posts de las últimas 2 semanas y desempeño por pilar/formato según las `metricas` de lo publicado).
 
 Cada semana proponer **5–8 temas** para elegir 3, indicando: pilar, formato sugerido, gancho en una línea, fuente principal y si es actualidad o atemporal. Respetar las reglas de arriba considerando lo publicado las 2 semanas anteriores (`personal/publicados/`).
 
